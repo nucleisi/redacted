@@ -4,7 +4,7 @@
 
 say "i'm hungry" and it'll rename you to **hungry**. say "i am tired" and you're **tired** now. also, it'll reply with "hi [x], i'm [REDACTED]" each time (*^w^)
 
-**[add it to your server!](<https://discord.com/oauth2/authorize?client_id=1571008674556678175&permissions=134286336&integration_type=0&scope=bot>)**
+**[add it to your server!](<https://discord.com/oauth2/authorize?client_id=1571008674556678175&permissions=2281769984&integration_type=0&scope=bot+applications.commands>)**
 
 ---
 
@@ -43,7 +43,7 @@ the regex it uses for this is written below:
 ## stuff to know
 
 - **role order matters!** discord won't let a bot rename anyone whose highest role is above the bot's. in server settings → roles, drag the bot's role above your members' roles if you want it to be able to rename them
-- **the server owner can't be renamed** by any bot; it only works on normal members
+- **the server owner can't be renamed** by any bot; it only works on normal members (people that are not the owner)
 - **nicknames max out at 32 characters**, so longer ones get trimmed before they're applied
 
 ---
